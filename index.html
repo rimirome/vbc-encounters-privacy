@@ -97,6 +97,7 @@
     font-size: 13px;
     margin-top: 20px;
   }
+  footer a { color: #ffdb8d; text-underline-offset: 0.2em; }
   @media (max-width: 540px) {
     main { padding: 24px 12px 40px; }
     article { padding: 22px 18px; border-radius: 14px; }
@@ -109,12 +110,12 @@
     <header>
       <span class="badge">Privacy Policy</span>
       <h1>VBC Encounters</h1>
-      <p class="meta">App ID (iOS &amp; Android): <code>io.github.rimirome.vbcencounters</code> &middot; Effective December 26, 2026</p>
+      <p class="meta">App ID (iOS &amp; Android): <code>io.github.rimirome.vbcencounters</code> &middot; Effective December 31, 2026</p>
     </header>
 
     <article>
       <p class="summary">
-        <strong>Short version:</strong> VBC Encounters works 100% offline on iOS and Android, does not request network permissions or make outbound network requests, and does not collect, sell, share, or transmit any personal data.
+        <strong>Short version:</strong> VBC Encounters works 100% offline on iOS and Android, does not request network permissions or make outbound network requests, and the developer does not collect, sell, share, or transmit any personal data.
       </p>
 
       <h2>1. Data We Collect</h2>
@@ -131,11 +132,11 @@
         <li><strong>iOS:</strong> Mirrored to local <code>UserDefaults</code> via the <code>vbcBackup</code> bridge under keys prefixed <code>vbc.backup.</code>. This storage remains on your device unless included in your own device-level iCloud or Finder backup settings.</li>
         <li><strong>Android:</strong> Mirrored to a scoped <code>SharedPreferences</code> file (<code>vbc_backup.xml</code>) configured in <code>backup_rules.xml</code> and <code>data_extraction_rules.xml</code> (<code>android:allowBackup="true"</code>). If you have Android Auto Backup or device-to-device transfer enabled in your Android device settings, the operating system may include <code>vbc_backup.xml</code> in your user-controlled OS backup or device transfer.</li>
       </ul>
-      <p>None of this data is ever collected by, transmitted to, or accessible to the developer or any third party. You can delete all locally saved data at any time by clearing the app's storage in Android Settings or uninstalling the app on iOS or Android, and you can manage or disable OS-level backups in your device settings.</p>
+      <p>The developer never collects, receives, or accesses this data. If you enable OS-level device backups or device-to-device transfers (iCloud, Finder, or Android Auto Backup), your platform provider handles those backups under your device settings and their terms. You can delete all locally saved data at any time by clearing the app's storage in Android Settings or uninstalling the app on iOS or Android, and you can manage or disable OS-level backups in your device settings.</p>
 
       <h2>3. Optional Sharing</h2>
       <p>At the end of a run, you may optionally choose to copy a text summary to your clipboard or share an end-of-run postcard image through your device's standard native share sheet (iOS or Android). Those exports contain only in-game results (such as town name, seed code, star rating, and people helped) and are initiated solely by your tap.</p>
-      <p>No data is sent automatically anywhere; where a shared image or summary goes is controlled entirely by the app or destination you pick in the iOS or Android share sheet.</p>
+      <p>The developer never receives shared postcards or summaries; once you choose a destination in the iOS or Android share sheet, that destination handles the exported file or text.</p>
 
       <h2>4. Educational Data &amp; Non-Medical Disclaimer</h2>
       <p>VBC Encounters is an educational healthcare strategy game. Town scenarios are loosely shaped by aggregated, publicly available US community health statistics (such as CDC PLACES and USDA ERS RUCA), while game pay rates, prices, and mechanics are fictionalized for play.</p>
@@ -152,7 +153,7 @@
     </article>
 
     <footer>
-      VBC Encounters &middot; Offline Strategy Game &middot; Effective December 26, 2026
+      VBC Encounters &middot; Offline Strategy Game &middot; Effective December 31, 2026 &middot; <a href="support.html">Help and support</a>
     </footer>
   </main>
 </body>
